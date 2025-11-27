@@ -1,2 +1,12 @@
-# python-mini-projects
-Small Python scripts and practice projects
+# Python Mini Projects
+
+Small practice scripts while learning Python.
+
+## Examples
+- Simple calculator
+- Number guessing game
+- Temperature converter
+- Basic text processing
+
+## Technologies
+- Python 3
